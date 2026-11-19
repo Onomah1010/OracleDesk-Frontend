@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build && node scripts/build-sw-manifest.mjs",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build && node scripts/build-sw-manifest.mjs",
+    "start": "node init && next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
